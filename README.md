@@ -15,7 +15,7 @@
 
 </div>
 
-[Installation](#installation) · [Compatibility](#compatibility-and-requirements) · [Troubleshooting](docs/troubleshooting.md) · [Contributing](#contributing) · [Changelog](CHANGELOG.md)
+[Installation](#installation) · [Compatibility](#compatibility-and-requirements) · [Troubleshooting](docs/troubleshooting.md) · [Testing](#testing-and-development) · [Contributing](#contributing) · [Changelog](CHANGELOG.md)
 
 A lightweight Linux background service for keyboards whose firmware switches RGB lighting on or off through the physical Scroll Lock LED. I started this project to address the problem on my own GNOME/Wayland setup. The daemon uses Python, evdev, sysfs and systemd rather than a proprietary RGB driver.
 
